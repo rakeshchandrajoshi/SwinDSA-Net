@@ -1,0 +1,6 @@
+tensorflow>=2.16,<2.19
+numpy>=1.26,<2.1
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+pydicom>=2.4

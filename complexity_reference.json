@@ -1,0 +1,16 @@
+{
+  "input_shape": [
+    112,
+    112,
+    3
+  ],
+  "parameters": {
+    "total": 8676536,
+    "trainable": 8670392,
+    "non_trainable": 6144
+  },
+  "core_macs": 528687104,
+  "gmacs": 0.528687104,
+  "gflops_1mac_equals_2flops": 1.057374208,
+  "note": "Analytical core MAC count; element-wise and normalization operations are excluded."
+}
